@@ -1,0 +1,47 @@
+[
+  {
+    "name": "VAISALI S",
+    "role": "CHAIRPERSON",
+    "photo": "images/chairman.jpg"
+  },
+  {
+    "name": "PRAGADEESHWARAN J",
+    "role": "SECRETARY",
+    "photo": "images/secretary.jpg"
+  },
+  {
+    "name": "HARIHARAN P",
+    "role": "SECRETARY",
+    "photo": "images/secretary.jpg"
+  },
+  {
+    "name": "SANYUKTHA G",
+    "role": "JOINT SECRETARY",
+    "photo": "images/joint-secretary.jpg"
+  },
+  {
+    "name": "HARINI P",
+    "role": "JOINT SECRETARY",
+    "photo": "images/joint-secretary.jpg"
+  },
+  {
+    "name": "PARVEZ C",
+    "role": "JOINT SECRETARY",
+    "photo": "images/joint-secretary.jpg"
+  },
+  {
+    "name": "HARIHARAN M M",
+    "role": "JOINT SECRETARY",
+    "photo": "images/joint-secretary.jpg"
+  },
+  {
+    "name": "SRIVISHNU S K",
+    "role": "TREASURER",
+    "photo": "images/treasurer.jpg"
+  },
+  {
+    "name": "DHASWIN KUMAR K",
+    "role": "TREASURER",
+    "photo": "images/treasurer.jpg"
+  }
+]

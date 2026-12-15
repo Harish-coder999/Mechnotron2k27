@@ -1,0 +1,101 @@
+:root {
+  --gold: #f6ca36;
+  --bg: #090a0d;
+  --panel: #121820;
+  --text: #f5f7fb;
+  --muted: #b8c0cc;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; min-height: 100vh; color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  background:
+    radial-gradient(ellipse at 18% 35%, rgba(142,91,34,.22), transparent 38%),
+    radial-gradient(ellipse at 82% 70%, rgba(24,95,130,.20), transparent 42%),
+    linear-gradient(135deg, #08090c, #17130f 48%, #080b12);
+}
+.navbar {
+  min-height: 76px; padding: 0 5.5%; display: flex; align-items: center;
+  justify-content: space-between; gap: 24px; background: rgba(10,12,16,.92);
+  border-bottom: 1px solid rgba(255,255,255,.08); position: sticky; top: 0; z-index: 10;
+  backdrop-filter: blur(14px);
+}
+.brand { color: #fff; text-decoration: none; font-size: 22px; font-weight: 800; letter-spacing: -.5px; }
+.brand-mark { color: var(--gold); margin-right: 9px; font-size: 25px; }
+.nav-links { display: flex; align-items: center; gap: clamp(18px, 3vw, 42px); }
+.nav-links a { color: #e8eaf0; text-decoration: none; font-weight: 700; transition: color .2s; }
+.nav-links a:hover, .nav-links a.active { color: var(--gold); }
+.menu-toggle { display: none; color: white; background: transparent; border: 0; font-size: 28px; cursor: pointer; }
+.page { width: min(1400px, 92%); margin: auto; }
+.hero { text-align: center; padding: 55px 12px 35px; }
+.eyebrow { color: var(--gold); font-size: 11px; letter-spacing: 4px; font-weight: 800; margin: 0 0 14px; }
+.hero h1 { margin: 0; color: var(--gold); font-size: clamp(32px, 5vw, 58px); line-height: 1.12; font-weight: 900; letter-spacing: -1.8px; }
+.hero h1 span { color: #ffd94d; }
+.subtitle { color: #d7dce5; font-size: clamp(16px, 2vw, 21px); margin: 17px 0 0; }
+.team-section { padding: 15px 0 70px; }
+.filters { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin: 12px 0 42px; }
+.filter-btn {
+  color: #edf0f5; background: rgba(9,12,17,.76); border: 1px solid rgba(255,255,255,.18);
+  border-radius: 10px; padding: 12px 17px; font-weight: 700; font-size: 14px;
+  cursor: pointer; transition: .2s ease;
+}
+.filter-btn:hover { border-color: var(--gold); transform: translateY(-2px); }
+.filter-btn.selected { background: var(--gold); color: #16130a; border-color: var(--gold); }
+.team-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 26px; }
+.member-card {
+    --accent: #e99a42;
+
+    background: linear-gradient(
+        145deg,
+        var(--accent),
+        #101722 75%
+    );
+
+    border: 2px solid var(--accent);
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+
+    box-shadow: 0 0 15px var(--accent);
+
+    transition: 0.3s ease;
+}
+
+.member-card:hover {
+    transform: translateY(-8px);
+}
+
+.avatar {
+    border: 4px solid var(--accent);
+    box-shadow: 0 0 12px var(--accent);
+}
+
+.member-role {
+    background: var(--accent);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+.avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.member-name { margin: 0; font-size: 19px; line-height: 1.35; overflow-wrap: anywhere; }
+.empty-state { text-align: center; color: var(--muted); padding: 40px; }
+footer { text-align: center; padding: 25px 12px; color: #929aa7; border-top: 1px solid rgba(255,255,255,.08); font-size: 13px; }
+@media (max-width: 1050px) { .team-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .navbar { min-height: 68px; }
+  .menu-toggle { display: block; }
+  .nav-links { display: none; position: absolute; top: 68px; left: 0; right: 0; padding: 20px 6%;
+    background: #101319; flex-direction: column; align-items: flex-start; gap: 20px; }
+  .nav-links.open { display: flex; }
+  .hero { padding-top: 45px; }
+  .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .member-card { padding: 22px 12px; }
+  .avatar { width: 125px; height: 125px; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 18px; }
+  .team-grid { grid-template-columns: 1fr; }
+  .member-card { max-width: 360px; width: 100%; margin: auto; }
+  .filter-btn { padding: 10px 12px; font-size: 12px; }
+}
