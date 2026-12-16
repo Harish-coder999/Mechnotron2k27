@@ -5,3 +5,7 @@
     height: auto;
 }
 
+.navbar a{
+    color: white;
+    font-style: normal;
+}
