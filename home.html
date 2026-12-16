@@ -10,10 +10,64 @@
     <link rel="stylesheet" href="mea_common.css">
 </head>
 <body>
-    <mech-navbar></mech-navbar>
-    <div id="Timer"></div>
+    
+    <video src="https://ik.imagekit.io/uz3athiv4/Mechnotron%202k27/Mechnotron%20background%20video?updatedAt=1797249629810"
+    autoplay muted loop playsinline preload="auto" disablepictureinpicture class="mea_back_video">
+    </video>
 
-    <script src="timer.js" defer></script>
+    <div class="background_video_overlay"></div>
+
+    <div class="foreground_content">
+        <mech-navbar></mech-navbar>
+        <div id="Timer" class="timer_function"></div>
+    </div>
+
+
     <script src="mea_common.js" defer></script>
+    <script>
+        const display = document.getElementById("Timer");
+        const c_time = new Date("2027-03-15T00:00:01").getTime();
+
+        function updateClock() {
+            const diff = c_time - Date.now()
+
+            if (diff <= 0){
+                display.textContent = "The event has Started!";
+            } else {
+                display.textContent = `${diff}`;
+            }
+
+            const seconds = Math.floor((diff / 1000) % 60);
+            const minutes = Math.floor((diff / 1000 / 60) % 60);
+            const hours = Math.floor((diff / 1000 / 60 / 60) % 24);
+            const days = Math.floor(diff / 1000 / 60 / 60 / 24);
+
+            display.innerHTML = 
+            `
+                <div class="d-flex flex-row justify-content-center align-items-center gap-4 ">
+                    <div>
+                        <p class="fs-1 timeclass">${days}</p>
+                        <p class="fs-5 timelabel">Days</p>
+                    </div>
+                    <div>
+                        <p class="fs-1 timeclass">${hours}</p>
+                        <p class="fs-5 timelabel">Hours</p>
+                    </div>
+                    <div>
+                        <p class="fs-1 timeclass">${minutes}</p>
+                        <p class="fs-5 timelabel">Minutes</p>
+                    </div>
+                    <div>
+                        <p class="fs-1 timeclass">${seconds}</p>
+                        <p class="fs-5 timelabel">Seconds</p>
+                    </div>
+                </div>
+            `;
+        }
+
+        updateClock();
+        setInterval(updateClock, 1000);
+    </script>
+
 </body>
 </html>
