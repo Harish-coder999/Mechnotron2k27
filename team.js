@@ -8,7 +8,7 @@ let activeFilter = "All";
 // Load JSON Data
 async function loadTeamData() {
     try {
-        const response = await fetch("./team.json");
+        const response = await fetch("datafiles/team.json");
 
         if (!response.ok) {
             throw new Error("Unable to load team.json");

@@ -3,9 +3,11 @@
     color: white;
     font-size: 1.5rem;
     height: auto;
+    font-family: sans-serif;
 }
 
 .navbar a{
     color: white;
     font-style: normal;
 }
+

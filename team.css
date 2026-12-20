@@ -15,12 +15,14 @@ body {
     radial-gradient(ellipse at 82% 70%, rgba(24,95,130,.20), transparent 42%),
     linear-gradient(135deg, #08090c, #17130f 48%, #080b12);
 }
+
 .navbar {
   min-height: 76px; padding: 0 5.5%; display: flex; align-items: center;
   justify-content: space-between; gap: 24px; background: rgba(10,12,16,.92);
   border-bottom: 1px solid rgba(255,255,255,.08); position: sticky; top: 0; z-index: 10;
   backdrop-filter: blur(14px);
 }
+
 .brand { color: #fff; text-decoration: none; font-size: 22px; font-weight: 800; letter-spacing: -.5px; }
 .brand-mark { color: var(--gold); margin-right: 9px; font-size: 25px; }
 .nav-links { display: flex; align-items: center; gap: clamp(18px, 3vw, 42px); }

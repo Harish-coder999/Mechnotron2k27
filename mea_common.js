@@ -8,6 +8,16 @@ class mech_navbar extends HTMLElement{
             <a href="team.html">Team</a>
             <a href="#">Mechnotron</a>
             <a href="#">Contact</a>
-        </div>`;
+            </div>`;
     }}
 customElements.define('mech-navbar', mech_navbar);
+
+class loader extends HTMLElement{
+    connectedCallback() {
+        this.innerHTML = `
+        <div class="loader">
+            <div class="loader-spinner"></div>
+            <p>Loading...</p>
+        </div>`;
+    }}
+customElements.define('mech-loader', loader);
